@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Huân Trần AI - Nơi chia sẻ kiến thức và công cụ AI miễn phí. Học AI dễ dàng, ứng dụng ngay!">
+    <meta name="keywords" content="AI miễn phí, học AI, công cụ AI, Huân Trần, ChatGPT, hướng dẫn AI">
+    <meta name="author" content="Huân Trần">
+
+    <title>Huân Trần AI - Chia Sẻ AI Miễn Phí Cho Mọi Người</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔥</text></svg>">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        media="print" onload="this.media='all'">
+</head>
+
+<body>
+
+    <!-- Urgency Bar -->
+    <div id="urgency-bar" class="urgency-bar">
+        <div class="urgency-content">
+            <span class="urgency-icon">🎁</span>
+            <span class="urgency-text">
+                <strong>TẶNG MIỄN PHÍ:</strong> Giáo trình AI Mastery 2026 - Chỉ còn <span id="spots-left">47</span>
+                suất!
+            </span>
+            <span class="urgency-timer">
+                ⏰ <span id="countdown">23:59:59</span>
+            </span>
+            <a href="#" class="urgency-btn" onclick="openGiftPopup()">NHẬN NGAY</a>
+        </div>
+        <button class="urgency-close" onclick="closeUrgencyBar()">×</button>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="huan-tran-closeup.jpg" alt="Huân Trần" id="logo-avatar" class="clickable-avatar"
+                    onclick="openImageLightbox('huan-tran.jpg')">
+                Huân Trần <span>AI</span>
+            </a>
+            <nav class="nav-links">
+                <a href="#categories">Danh mục</a>
+                <a href="#featured">Bài viết</a>
+                <a href="#giao-trinh">Giáo trình</a>
+            </nav>
+            <a href="#" class="btn btn-primary btn-pulse" onclick="openGiftPopup()">
+                <i class="fa-solid fa-gift"></i> Nhận Quà <span class="badge-hot">FREE</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <!-- Live viewers -->
+            <div class="live-indicator animate-in">
+                <span class="live-dot"></span>
+                <span id="live-viewers">127</span> người đang xem
+            </div>
+
+            <!-- Profile Section with Clickable Avatar -->
+            <div class="profile-section animate-in">
+                <img src="huan-tran-closeup.jpg" alt="Huân Trần" class="profile-img clickable-avatar" id="hero-avatar"
+                    onclick="openImageLightbox('huan-tran.jpg')">
+                <h2 class="profile-name">Xin chào, mình là <span>Huân Trần</span> 👋</h2>
+                <p class="profile-tagline">Người chia sẻ AI miễn phí cho cộng đồng Việt Nam</p>
+                <p class="profile-click-hint"><i class="fa-solid fa-hand-pointer"></i> Click vào ảnh để xem lớn hơn</p>
+            </div>
+
+            <h1 class="animate-in delay-1">
+                Học <span class="highlight">AI</span> Dễ Dàng <br>Ứng Dụng Ngay Hôm Nay!
+            </h1>
+            <p class="animate-in delay-2">
+                Mình tổng hợp những công cụ AI hay nhất, hướng dẫn chi tiết từ A-Z. <strong>100% miễn phí</strong> -
+                Không giấu nghề!
+            </p>
+
+            <div class="urgency-message animate-in delay-2">
+                <i class="fa-solid fa-fire"></i>
+                <strong>500+ người</strong> đã đăng ký tuần này. Bạn còn chờ gì?
+            </div>
+
+            <div class="hero-btns animate-in delay-3">
+                <a href="#" class="btn btn-primary btn-lg btn-pulse" onclick="openGiftPopup()">
+                    <i class="fa-solid fa-gift"></i> Nhận Giáo Trình Miễn Phí
+                </a>
+                <a href="#giao-trinh" class="btn btn-outline btn-lg">
+                    <i class="fa-solid fa-book"></i> Xem Nội Dung
+                </a>
+            </div>
+
+            <!-- Stats -->
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number">5</span>
+                    <span class="stat-label">Phần giáo trình</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">2,500+</span>
+                    <span class="stat-label">Học viên đã tham gia</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">FREE</span>
+                    <span class="stat-label">Hoàn toàn miễn phí</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GIÁO TRÌNH - Course Structure -->
+    <section id="giao-trinh" class="course-section">
+        <div class="container">
+            <h2 class="section-title">📚 Giáo Trình AI Mastery 2026</h2>
+            <p class="section-subtitle">5 phần - Từ cơ bản đến nâng cao - <strong
+                    style="color: var(--accent-primary);">MIỄN PHÍ 100%</strong></p>
+
+            <div class="course-grid">
+                <!-- Part 1 -->
+                <div class="course-card">
+                    <div class="course-part">PHẦN 1</div>
+                    <div class="course-icon"><i class="fa-solid fa-lightbulb"></i></div>
+                    <h3>AI Là Gì? Bắt Đầu Từ Đâu?</h3>
+                    <p>Hiểu bản chất AI, các loại AI phổ biến, cách AI thay đổi cuộc sống và công việc.</p>
+                    <ul class="course-topics">
+                        <li>AI là gì? (giải thích đơn giản)</li>
+                        <li>Các loại AI: ChatGPT, Claude, Gemini</li>
+                        <li>Cách đăng ký tài khoản miễn phí</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline btn-sm" onclick="openGiftPopup()">
+                        <i class="fa-solid fa-download"></i> Tải Phần 1
+                    </a>
+                </div>
+
+                <!-- Part 2 -->
+                <div class="course-card">
+                    <div class="course-part">PHẦN 2</div>
+                    <div class="course-icon"><i class="fa-solid fa-comments"></i></div>
+                    <h3>Prompt Engineering Cơ Bản</h3>
+                    <p>Học cách đặt câu hỏi để AI trả lời chính xác nhất - Bí quyết mà ít người biết!</p>
+                    <ul class="course-topics">
+                        <li>Cấu trúc prompt hiệu quả</li>
+                        <li>50+ prompt mẫu copy-paste</li>
+                        <li>Các lỗi phổ biến cần tránh</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline btn-sm" onclick="openGiftPopup()">
+                        <i class="fa-solid fa-download"></i> Tải Phần 2
+                    </a>
+                </div>
+
+                <!-- Part 3 -->
+                <div class="course-card popular">
+                    <div class="course-badge">🔥 PHỔ BIẾN NHẤT</div>
+                    <div class="course-part">PHẦN 3</div>
+                    <div class="course-icon"><i class="fa-solid fa-sack-dollar"></i></div>
+                    <h3>Kiếm Tiền Với AI</h3>
+                    <p>Các cách kiếm tiền thực tế với AI - Affiliate, Freelance, Content, và hơn thế nữa!</p>
+                    <ul class="course-topics">
+                        <li>5 nguồn thu nhập với AI</li>
+                        <li>Case study: 10 triệu/tháng đầu tiên</li>
+                        <li>Lộ trình 30-60-90 ngày</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary btn-sm btn-pulse" onclick="openGiftPopup()">
+                        <i class="fa-solid fa-download"></i> Tải Phần 3
+                    </a>
+                </div>
+
+                <!-- Part 4 -->
+                <div class="course-card">
+                    <div class="course-part">PHẦN 4</div>
+                    <div class="course-icon"><i class="fa-solid fa-image"></i></div>
+                    <h3>AI Tạo Ảnh & Video</h3>
+                    <p>Học cách tạo ảnh đẹp, video chuyên nghiệp bằng AI - Không cần kỹ năng thiết kế!</p>
+                    <ul class="course-topics">
+                        <li>Midjourney, DALL-E, Leonardo</li>
+                        <li>Sora, Runway tạo video AI</li>
+                        <li>Prompt tạo ảnh viral</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline btn-sm" onclick="openGiftPopup()">
+                        <i class="fa-solid fa-download"></i> Tải Phần 4
+                    </a>
+                </div>
+
+                <!-- Part 5 -->
+                <div class="course-card">
+                    <div class="course-part">PHẦN 5</div>
+                    <div class="course-icon"><i class="fa-solid fa-rocket"></i></div>
+                    <h3>Xây Dựng Business Với AI</h3>
+                    <p>Tận dụng AI để scale business lên tầm cao mới - Automation, Marketing, Sales.</p>
+                    <ul class="course-topics">
+                        <li>AI Automation cho business</li>
+                        <li>Marketing với AI x10 hiệu quả</li>
+                        <li>Xây hệ thống tự động hóa</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline btn-sm" onclick="openGiftPopup()">
+                        <i class="fa-solid fa-download"></i> Tải Phần 5
+                    </a>
+                </div>
+            </div>
+
+            <div class="course-cta">
+                <div class="course-cta-content">
+                    <img src="huan-tran-closeup.jpg" alt="Huân Trần" class="cta-avatar clickable-avatar"
+                        onclick="openImageLightbox('huan-tran.jpg')">
+                    <div>
+                        <h3>🎁 Nhận TRỌN BỘ 5 PHẦN - Hoàn toàn MIỄN PHÍ!</h3>
+                        <p>Điền thông tin bên dưới để nhận ngay qua Email + Zalo</p>
+                    </div>
+                </div>
+                <a href="#" class="btn btn-primary btn-lg btn-pulse" onclick="openGiftPopup()">
+                    <i class="fa-solid fa-gift"></i> NHẬN GIÁO TRÌNH NGAY
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section id="categories" class="categories">
+        <div class="container">
+            <h2 class="section-title">📚 Chủ Đề AI Phổ Biến</h2>
+            <p class="section-subtitle">Hoặc chọn chủ đề cụ thể bạn quan tâm</p>
+            <div class="category-grid">
+                <a href="#" class="category-card">
+                    <div class="cat-icon"><i class="fa-solid fa-comments"></i></div>
+                    <h3>AI Chat & Viết</h3>
+                    <p>ChatGPT, Claude, Gemini...</p>
+                    <span class="cat-count">15 bài</span>
+                    <span class="cat-badge-hot">🔥 Hot</span>
+                </a>
+                <a href="#" class="category-card">
+                    <div class="cat-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                    <h3>AI Tạo Ảnh</h3>
+                    <p>Midjourney, DALL-E, Leonardo...</p>
+                    <span class="cat-count">12 bài</span>
+                </a>
+                <a href="#" class="category-card">
+                    <div class="cat-icon"><i class="fa-solid fa-film"></i></div>
+                    <h3>AI Làm Video</h3>
+                    <p>Sora, Runway, CapCut AI...</p>
+                    <span class="cat-count">10 bài</span>
+                </a>
+                <a href="#" class="category-card">
+                    <div class="cat-icon"><i class="fa-solid fa-sack-dollar"></i></div>
+                    <h3>Kiếm Tiền Với AI</h3>
+                    <p>Affiliate, Freelance, Business...</p>
+                    <span class="cat-count">8 bài</span>
+                    <span class="cat-badge-new">⚡ Mới</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Posts -->
+    <section id="featured" class="featured">
+        <div class="container">
+            <h2 class="section-title">🔥 Bài Viết Mới Nhất</h2>
+            <p class="section-subtitle">Nội dung được trích từ giáo trình</p>
+            <div class="post-grid">
+                <article class="post-card">
+                    <div class="post-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=600&h=400&fit=crop"
+                            alt="Hướng dẫn ChatGPT" class="post-image" loading="lazy">
+                        <span class="post-badge free">MIỄN PHÍ</span>
+                    </div>
+                    <div class="post-content">
+                        <span class="post-tag">AI CHAT</span>
+                        <h3><a href="review.html">Hướng Dẫn Dùng ChatGPT Từ A-Z Cho Người Mới</a></h3>
+                        <p>Trích từ Phần 1: AI Là Gì? Bắt Đầu Từ Đâu?</p>
+                        <div class="post-meta">
+                            <span><i class="fa-regular fa-clock"></i> Hôm nay</span>
+                            <span class="trending"><i class="fa-solid fa-fire"></i> Trending</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="post-card">
+                    <div class="post-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=600&h=400&fit=crop"
+                            alt="AI tạo ảnh" class="post-image" loading="lazy">
+                        <span class="post-badge hot">HOT</span>
+                    </div>
+                    <div class="post-content">
+                        <span class="post-tag">AI TẠO ẢNH</span>
+                        <h3><a href="ai-tao-anh.html">5 Công Cụ AI Tạo Ảnh Miễn Phí Đẹp Nhất 2026</a></h3>
+                        <p>Trích từ Phần 4: AI Tạo Ảnh & Video</p>
+                        <div class="post-meta">
+                            <span><i class="fa-regular fa-clock"></i> 2 ngày trước</span>
+                            <span><i class="fa-regular fa-heart"></i> 3.5k thích</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="post-card">
+                    <div class="post-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1553729459-efe14ef6055d?w=600&h=400&fit=crop"
+                            alt="Kiếm tiền với AI" class="post-image" loading="lazy">
+                        <span class="post-badge new">MỚI</span>
+                    </div>
+                    <div class="post-content">
+                        <span class="post-tag">KIẾM TIỀN</span>
+                        <h3><a href="kiem-tien-ai.html">Cách Kiếm 5-10 Triệu/Tháng Với AI (Thực Tế)</a></h3>
+                        <p>Trích từ Phần 3: Kiếm Tiền Với AI</p>
+                        <div class="post-meta">
+                            <span><i class="fa-regular fa-clock"></i> 3 ngày trước</span>
+                            <span><i class="fa-regular fa-heart"></i> 5.0k thích</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <div class="view-all-wrapper">
+                <a href="#" class="btn btn-outline btn-lg" onclick="openGiftPopup()">
+                    Nhận Giáo Trình Đầy Đủ <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col footer-about">
+                    <a href="index.html" class="logo">
+                        <img src="huan-tran-closeup.jpg" alt="Huân Trần" class="clickable-avatar"
+                            onclick="openImageLightbox('huan-tran.jpg')">
+                        Huân Trần <span>AI</span>
+                    </a>
+                    <p>Mình là Huân - người đam mê chia sẻ kiến thức AI miễn phí cho cộng đồng. Cùng nhau học hỏi nhé!
+                    </p>
+                    <div class="social-links">
+                        <a href="#" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" title="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                        <a href="#" title="Zalo"><i class="fa-solid fa-comment-dots"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Giáo Trình</h4>
+                    <a href="#" onclick="openGiftPopup()">Phần 1: AI Là Gì?</a>
+                    <a href="#" onclick="openGiftPopup()">Phần 2: Prompt Engineering</a>
+                    <a href="#" onclick="openGiftPopup()">Phần 3: Kiếm Tiền Với AI</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Chủ Đề Hot</h4>
+                    <a href="#">Học ChatGPT</a>
+                    <a href="#">AI tạo ảnh</a>
+                    <a href="#">Kiếm tiền online</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Liên Hệ</h4>
+                    <a href="#">Facebook</a>
+                    <a href="#">Zalo: 0xxx.xxx.xxx</a>
+                    <a href="#">Email</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Huân Trần AI. Chia sẻ từ ❤️</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- GIFT POPUP - Thu thập Email + Zalo -->
+    <div id="gift-popup" class="popup-overlay" style="display: none;">
+        <div class="popup-box">
+            <button class="popup-close" onclick="closeGiftPopup()">×</button>
+            <div class="popup-content">
+                <img src="huan-tran-closeup.jpg" alt="Huân Trần" class="popup-avatar clickable-avatar"
+                    onclick="openImageLightbox('huan-tran.jpg')">
+                <h2>Nhận <span style="color: var(--accent-primary);">GIÁO TRÌNH AI</span> Miễn Phí!</h2>
+                <p class="popup-desc">Trọn bộ <strong>5 phần</strong> - Trị giá 2 triệu - Tặng <strong>FREE</strong> cho
+                    bạn!</p>
+
+                <div class="popup-scarcity">
+                    <span class="popup-timer">⏰ Ưu đãi kết thúc sau: <strong
+                            id="popup-countdown">23:59:59</strong></span>
+                    <div class="popup-spots">
+                        <span>🔥 Chỉ còn <strong id="popup-spots">47</strong> suất hôm nay!</span>
+                        <div class="scarcity-bar">
+                            <div class="scarcity-fill" style="width: 76%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <form id="lead-form" class="popup-form">
+                    <input type="text" name="name" placeholder="Tên của bạn..." required>
+                    <input type="email" name="email" placeholder="Email nhận giáo trình..." required>
+                    <input type="tel" name="zalo" placeholder="Số Zalo (để nhận hỗ trợ)..." required>
+                    <button type="submit" class="btn btn-primary btn-lg btn-pulse" style="width: 100%;">
+                        <i class="fa-solid fa-gift"></i> NHẬN GIÁO TRÌNH MIỄN PHÍ
+                    </button>
+                </form>
+
+                <p class="popup-note">
+                    <i class="fa-solid fa-lock"></i> 100% miễn phí. Thông tin được bảo mật tuyệt đối.
+                </p>
+
+                <div class="popup-testimonials">
+                    <p>⭐⭐⭐⭐⭐ "<em>Giáo trình này giúp mình kiếm được 10 triệu đầu tiên với AI!</em>" - Minh Anh</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- IMAGE LIGHTBOX - Xem ảnh lớn -->
+    <div id="image-lightbox" class="lightbox-overlay" style="display: none;" onclick="closeImageLightbox()">
+        <button class="lightbox-close">&times;</button>
+        <img id="lightbox-image" src="" alt="Huân Trần AI" class="lightbox-image">
+        <p class="lightbox-caption">Huân Trần - Founder Huân Trần AI</p>
+    </div>
+
+    <!-- Sticky Bottom Bar -->
+    <div id="sticky-bottom" class="sticky-bottom">
+        <span><i class="fa-solid fa-gift"></i> Giáo trình FREE đang chờ!</span>
+        <a href="#" class="btn btn-primary btn-sm" onclick="openGiftPopup()">Nhận Ngay</a>
+    </div>
+
+    <!-- Back to Top -->
+    <button id="backToTop" class="back-to-top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
